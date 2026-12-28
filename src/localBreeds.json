@@ -1206,6 +1206,13 @@
     "sprites": ["ZGWAV","bwKDP"],
     "tags": ["two-head","western","death","hybrid","regular"]
   },
+  "Jollyheart": {
+    "dimorphism": false,
+    "genderOnly": "f",
+    "releaseDate": "2026-12-25",
+    "sprites": ["Gtngs"],
+    "tags": ["standard","christmas"]
+  },
   "Kaikos": {
     "dimorphism": false,
     "genderOnly": false,
