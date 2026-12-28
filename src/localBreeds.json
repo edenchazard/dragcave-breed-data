@@ -1715,7 +1715,7 @@
   },
   "Pikarys Pygmy": {
     "dimorphism": false,
-    "genderOnly," "m",
+    "genderOnly": "m",
     "releaseDate": "2026-12-25",
     "sprites": ["SendA"],
     "tags": ["pygmy","christmas"]
