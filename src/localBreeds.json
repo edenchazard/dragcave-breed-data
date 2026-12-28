@@ -1206,6 +1206,13 @@
     "sprites": ["ZGWAV","bwKDP"],
     "tags": ["two-head","western","death","hybrid","regular"]
   },
+  "Jollyheart": {
+    "dimorphism": false,
+    "genderOnly": "f",
+    "releaseDate": "2026-12-25",
+    "sprites": ["Gtngs"],
+    "tags": ["standard","christmas"]
+  },
   "Kaikos": {
     "dimorphism": false,
     "genderOnly": false,
@@ -1712,6 +1719,13 @@
     "releaseDate": "2025-05-21",
     "sprites": ["mPFsa"],
     "tags": ["standard","western","p:dark","s:magi","alpine","regular"]
+  },
+  "Pikarys Pygmy": {
+    "dimorphism": false,
+    "genderOnly": "m",
+    "releaseDate": "2026-12-25",
+    "sprites": ["SendA"],
+    "tags": ["pygmy","christmas"]
   },
   "Pillow": {
     "dimorphism": true,
