@@ -343,7 +343,14 @@
     "dimorphism": false,
     "genderOnly": false,
     "releaseDate": "2016-07-10",
-    "sprites": ["sHE0e"],
+    "subentries": {
+      "Active": {
+        "sprites": ["BbbBr"]
+      },
+      "__regular__": {
+        "sprites": ["sHE0e"],
+      }
+    },
     "tags": ["standard","eastern","lightning","alpine","forest","regular","Has BSA"]
   },
   "Boreal": {
