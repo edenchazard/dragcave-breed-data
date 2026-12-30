@@ -1731,8 +1731,15 @@
     "dimorphism": false,
     "genderOnly": "m",
     "releaseDate": "2026-12-25",
-    "sprites": ["SendA"],
-    "tags": ["pygmy","christmas"]
+    "subentries": {
+      "Infused": {
+        "sprites": ["hNn2k"],
+      },
+      "__regular__": {
+        "sprites": ["SendA"]
+      }
+    },
+    "tags": ["pygmy","christmas","has BSA"]
   },
   "Pillow": {
     "dimorphism": true,
