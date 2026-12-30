@@ -343,7 +343,14 @@
     "dimorphism": false,
     "genderOnly": false,
     "releaseDate": "2016-07-10",
-    "sprites": ["sHE0e"],
+    "subentries": {
+      "Active": {
+        "sprites": ["BbbBr"]
+      },
+      "__regular__": {
+        "sprites": ["sHE0e"]
+      }
+    },
     "tags": ["standard","eastern","lightning","alpine","forest","regular","Has BSA"]
   },
   "Boreal": {
@@ -2030,7 +2037,7 @@
     "dimorphism": true,
     "genderOnly": false,
     "releaseDate": "2026-08-30",
-    "sprites": ["1pxuB","XLdsK"],
+    "sprites": ["i47iQ","FOt4h"],
     "tags": ["drake","regular","coast"]
   },
   "Seawyrm Pygmy": {
@@ -2284,7 +2291,14 @@
     "dimorphism": false,
     "genderOnly": false,
     "releaseDate": "2026-05-21",
-    "sprites": ["j78Zl"],
+    "subentries": {
+      "Charged": {
+        "sprites": ["UKyX0"]
+      },
+      "__regular__": {
+        "sprites": ["j78Zl"]
+      }
+    },
     "tags": ["standard","regular","alpine","forest"]
   },
   "Stratos": {
