@@ -1725,7 +1725,7 @@
     "genderOnly": "m",
     "releaseDate": "2026-12-25",
     "sprites": ["SendA"],
-    "tags": ["pygmy","western","cave","christmas"]
+    "tags": ["pygmy","western","cave","christmas","Has BSA"]
   },
   "Pillow": {
     "dimorphism": true,
