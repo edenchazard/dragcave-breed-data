@@ -2285,7 +2285,7 @@
     "genderOnly": false,
     "releaseDate": "2026-05-21",
     "sprites": ["j78Zl"],
-    "tags": ["standard","regular","alpine","forest"]
+    "tags": ["standard","regular","alpine","forest"],
     "subentries": {
       "Charged": {
         "sprites": ["UKyX0"]
