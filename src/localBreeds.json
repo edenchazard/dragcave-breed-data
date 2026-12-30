@@ -1733,7 +1733,7 @@
     "releaseDate": "2026-12-25",
     "subentries": {
       "Infused": {
-        "sprites": ["hNn2k"],
+        "sprites": ["hNn2k"]
       },
       "__regular__": {
         "sprites": ["SendA"]
