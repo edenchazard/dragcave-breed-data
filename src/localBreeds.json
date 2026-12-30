@@ -2284,7 +2284,14 @@
     "dimorphism": false,
     "genderOnly": false,
     "releaseDate": "2026-05-21",
-    "sprites": ["j78Zl"],
+    "subentries": {
+      "Charged": {
+        "sprites": ["UKyX0"]
+      },
+      "__regular__": {
+        "sprites": ["j78Zl"],
+      }
+    },
     "tags": ["standard","regular","alpine","forest"]
   },
   "Stratos": {
