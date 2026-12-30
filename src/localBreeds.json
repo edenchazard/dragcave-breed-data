@@ -1211,7 +1211,7 @@
     "genderOnly": "f",
     "releaseDate": "2026-12-25",
     "sprites": ["Gtngs"],
-    "tags": ["standard","christmas"]
+    "tags": ["standard","wingless","cave","christmas"]
   },
   "Kaikos": {
     "dimorphism": false,
@@ -1725,7 +1725,7 @@
     "genderOnly": "m",
     "releaseDate": "2026-12-25",
     "sprites": ["SendA"],
-    "tags": ["pygmy","christmas"]
+    "tags": ["pygmy","western","cave","christmas"]
   },
   "Pillow": {
     "dimorphism": true,
