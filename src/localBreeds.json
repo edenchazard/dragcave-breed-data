@@ -2285,12 +2285,12 @@
     "genderOnly": false,
     "releaseDate": "2026-05-21",
     "sprites": ["j78Zl"],
-    "tags": ["standard","regular","alpine","forest"],
     "subentries": {
       "Charged": {
         "sprites": ["UKyX0"]
       }
-    }
+    },
+    "tags": ["standard","regular","alpine","forest"]
   },
   "Stratos": {
     "dimorphism": false,
