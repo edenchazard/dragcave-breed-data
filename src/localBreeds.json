@@ -1218,7 +1218,7 @@
     "genderOnly": "f",
     "releaseDate": "2026-12-25",
     "sprites": ["Gtngs"],
-    "tags": ["standard","christmas"]
+    "tags": ["standard","wingless","cave","christmas"]
   },
   "Kaikos": {
     "dimorphism": false,
@@ -1739,7 +1739,7 @@
         "sprites": ["SendA"]
       }
     },
-    "tags": ["pygmy","christmas","Has BSA"]
+    "tags": ["pygmy","western","cave","christmas","Has BSA"]
   },
   "Pillow": {
     "dimorphism": true,
